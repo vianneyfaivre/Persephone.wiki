@@ -1,1 +1,1 @@
-Welcome to the Persephone wiki!
+**[Getting Started](https://github.com/vianneyfaivre/Persephone/wiki/Getting-Started)**
