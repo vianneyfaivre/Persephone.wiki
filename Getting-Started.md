@@ -52,6 +52,9 @@ Pre requisites : applications to monitor, csv config
 
 ## Run Persephone
 
+Execute the following command:
 ```
 java -Dpersephone.applications.csv=/path/to/applications.csv -jar persephone-<version>.jar
 ```
+
+That's it! Now just go to [http://localhost:8080/](http://localhost:8080/).
