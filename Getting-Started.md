@@ -36,8 +36,8 @@ Applications that you want to monitor have to be listed in a CSV file.
 
 ```
 Application Name,Environment,URL,Actuator Auth Scheme,Actuator username,Actuator password
-Persephone,dev,http://localhost:9191,BASIC,admin,admin
-Persephone,dev-secured,http://devmachine:9191,,,
+Persephone,dev-secured,http://localhost:9191,BASIC,admin,admin
+Persephone,dev,http://devmachine:9191,,,
 ```
 
 **2. Path to the CSV**
