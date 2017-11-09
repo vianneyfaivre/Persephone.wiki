@@ -32,7 +32,9 @@ This will enable the use of Actuator endpoint GET /logfile (available since Spri
 
 ## Persephone: Configuration
 
-Applications that you want to monitor have to be listed in a CSV file. If Actuator REST APIs are protected by HTTP Basic Auth, you have to specify the username and password to use in that CSV file (see example below).
+Applications that you want to monitor have to be listed in a CSV file. 
+
+If Actuator REST APIs are protected by HTTP Basic Auth, you have to specify the username and password to use in that CSV file (see example below).
 
 **1. CSV format**
 
