@@ -1,6 +1,6 @@
 ## Download the latest release of Persephone
 
-TODO
+[Latest release](https://github.com/vianneyfaivre/Persephone/releases/latest)
 
 ## Pre-requisites : Applications to monitor
 
