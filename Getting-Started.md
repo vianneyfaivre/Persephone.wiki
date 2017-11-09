@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Download the latest release of Persephone
 
 TODO
