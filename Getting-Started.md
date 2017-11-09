@@ -1,6 +1,10 @@
-## Download the latest release of Persephone
+Persephone can monitor Spring applications that have Actuator enabled. 
 
-[Latest release](https://github.com/vianneyfaivre/Persephone/releases/latest)
+There is no direct dependency from applications that are monitored to Persephone. Persephone consumes REST APIs exposed by Actuator features.
+
+## Download Persephone JAR
+
+[Latest Release](https://github.com/vianneyfaivre/Persephone/releases/latest)
 
 ## Pre-requisites : Applications to monitor
 
@@ -26,9 +30,9 @@ Add the following dependency to your POM:
 
 This will enable the use of Actuator endpoint GET /logfile (available since Spring Boot 1.5)
 
-## Pre-requisites : Persephone
+## Persephone: Configuration
 
-Applications that you want to monitor have to be listed in a CSV file.
+Applications that you want to monitor have to be listed in a CSV file. If Actuator REST APIs are protected by HTTP Basic Auth, you have to specify the username and password to use in that CSV file (see example below).
 
 **1. CSV format**
 
