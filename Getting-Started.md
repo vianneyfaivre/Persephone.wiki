@@ -57,4 +57,9 @@ Execute the following command:
 java -Dpersephone.applications.csv=/path/to/applications.csv -jar persephone-<version>.jar
 ```
 
+Or this one if you want to specify the port:
+```
+java -Dserver.port=10000 -Dloader.main=re.vianneyfaiv.PersephoneApplication -Dpersephone.applications.csv=/path/to/applications.csv -jar persephone-<version>.jar
+```
+
 That's it! Now just go to [http://localhost:8080/](http://localhost:8080/).
