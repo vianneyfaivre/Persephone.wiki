@@ -28,7 +28,7 @@ Add the following dependency to your POM:
 
 **3. Set property `logging.path` or `logging.file`**
 
-This will enable the use of Actuator endpoint GET /logfile (available since Spring Boot 1.5)
+This will enable the use of Actuator endpoint GET /logfile
 
 ## Persephone: Configuration
 
