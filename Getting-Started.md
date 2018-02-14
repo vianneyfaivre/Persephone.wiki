@@ -48,8 +48,6 @@ Persephone,dev,http://devmachine:9191,,,
 
 Set the property `persephone.applications.csv` with the path to the CSV file. 
 
-Pre requisites : applications to monitor, csv config
-
 ## Run Persephone
 
 Execute the following command:
