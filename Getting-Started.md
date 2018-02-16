@@ -40,8 +40,8 @@ If Actuator REST APIs are protected by HTTP Basic Auth, you have to specify the 
 
 ```
 Application Name,Environment,URL,Actuator Auth Scheme,Actuator username,Actuator password
-Persephone,dev-secured,http://localhost:9191,BASIC,admin,admin
-Persephone,dev,http://devmachine:9191,,,
+Persephone,dev-secured,http://localhost:9191/actuator,BASIC,admin,admin
+Persephone,dev,http://devmachine:9191/actuator,,,
 ```
 
 **2. Path to the CSV**
